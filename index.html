@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nousey — VFX Portfolio</title>
+  <meta name="description" content="Hi, I’m Nousey, a 15-year-old VFX editor passionate about turning ideas into stunning visuals. I love bringing stories to life through creative and precise effects, always aiming to make every frame count.
+I value building strong relationships with clients, understanding their vision, and delivering work that exceeds expectations. Even at a young age, I’m dedicated, eager to learn, and ready to take on projects that challenge me and push my skills further.
+
+If you’re looking for a passionate, reliable, and creative VFX editor, let’s make something amazing together." />
+  <link href="css/style.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="bg-wrap">
+    <canvas id="three-canvas"></canvas>
+    <div class="overlay-2d" id="parallax"><div class="vignette"></div></div>
+  </div>
+
+  <header>
+    <div class="brand">
+      <div class="logo">NY</div>
+      <div class="meta">
+        <div style="font-weight:700">NOUSEY</div>
+        <div style="font-size:12px;color:var(--muted)">VFX Editor • Motion • Grade</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="mailto:nouseyeditor.com">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="center-stage">
+      <div class="title-wrap">
+        <div class="eyebrow">SHOWREEL</div>
+        <h1 class="title" id="title"></h1>
+        <p class="subtitle">About Me
+
+Hi, I’m Nousey, a 15-year-old VFX editor passionate about turning ideas into stunning visuals. I love bringing stories to life through creative and precise effects, always aiming to make every frame count.
+
+I value building strong relationships with clients, understanding their vision, and delivering work that exceeds expectations. Even at a young age, I’m dedicated, eager to learn, and ready to take on projects that challenge me and push my skills further.
+
+If you’re looking for a passionate, reliable, and creative VFX editor, let’s make something amazing together.</p>
+
+        <div class="enter-cta">
+          <button class="btn" id="enterBtn">Enter Site</button>
+          <button class="btn ghost" id="soundToggle">Sound: Auto</button>
+        </div>
+
+        <section id="projects">
+          <div class="grid" id="grid">
+            <div class="card" data-title="" data-video="assets/projects/aurora.mp4"><img src="assets/projects/aurora-thumb.gif" alt=""><div class="meta"></div></div>
+            <div class="card" data-title="" data-video="assets/projects/drive.mp4"><img src="assets/projects/drive-thumb.gif" alt=""><div class="meta"></div></div>
+            <div class="card" data-title="" data-video="assets/projects/fragment.mp4"><img src="assets/projects/fragment-thumb.gif" alt=""><div class="meta"></div></div>
+
+          </div>
+        </section>
+
+      </div>
+
+      <aside class="side-panel">
+        <div class="reel-card">
+          <div class="reel-thumb" id="reelThumb"><img src="assets/showreel/showreel-poster.JPG" alt="Showreel"></div>
+          <div style="margin-top:12px;display:flex;gap:10px;align-items:center;justify-content:space-between">
+            <div style="font-weight:700">Showreel • 00:14</div>
+            <button class="btn" id="playReel">Play</button>
+          </div>
+        </div>
+
+        <div style="margin-top:18px" class="reel-card">
+          <div style="font-weight:700;margin-bottom:10px">Intro — About</div>
+          <div class="intro-frame" id="introFrame">
+            <video id="introVid" src="assets/intro/nousey.mp4" poster="assets/intro/intro-poster.jpg" controls playsinline style="width:100%;height:auto;border-radius:6px;background:#000"></video>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <div class="case-modal" id="caseModal"><div class="case-sheet" role="dialog" aria-modal="true"><button class="btn close-x" id="closeCase">Close</button><div class="case-media" id="caseMedia"></div><div class="case-info"><h3 id="caseTitle">Project</h3><p id="caseDesc" style="color:var(--muted)">—</p><div style="margin-top:18px;color:var(--muted);font-size:13px">Tools: After Effects • 2025</div></div></div></div>
+<div class="socials">
+  <a href="https://tiktok.com/@nousey.vfx" target="_blank" class="social-link tiktok">
+    <img src="assets/socials/tiktok.svg" alt="TikTok">
+  </a>
+  <a href="https://youtube.com/@nousey.vfxxxx" target="_blank" class="social-link youtube">
+    <img src="assets/socials/youtube.svg" alt="YouTube">
+  </a>
+  <a href="https://haunt.gg/zac" target="_blank" class="social-link haunt.gg">
+    <img src="assets/socials/haunt.svg" alt="haunt.gg">
+  </a>
+</div>
+
+  <footer>© 2025 NOUSEY — VFX Editor — <a href="nouseyeditor@gmail-com" style="color:var(--muted);text-decoration:none">nouseyeditor@gmail.com</a></footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="js/threeScene.js"></script>
+  <script src="js/glitchText.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

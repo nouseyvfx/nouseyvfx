@@ -1,0 +1,1 @@
+Place your project thumbnails (JPG/PNG) here and your mp4 files. Filenames should match data-video attributes in index.html.
